@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Effortless Elegance System™ — Dress Your Intelligence</title>
+<meta name="description" content="Expert-backed elegance on accessible budgets. Find your archetype. Build your capsule. 10-minute mornings.">
+<style>
+:root{
+  --bg-primary:#0f1419;--bg-secondary:#1a1f26;--bg-tertiary:#2d3748;
+  --accent-primary:#d8a8c4;--accent-secondary:#e8c4d8;
+  --text-primary:#f0f4f8;--text-secondary:#a0aec0;--text-muted:#8899bb;
+  --border-color:#4b5563;--sage:#6B9080;
+}
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital@0;1&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg-primary);color:var(--text-primary);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:16px;line-height:1.8}
+h1,h2,h3{font-family:Merriweather,Georgia,serif}
+h1{font-size:48px;font-weight:300;letter-spacing:2px;font-style:italic}
+h2{font-size:28px;font-weight:400;letter-spacing:1px;font-style:italic}
+h3{font-size:20px;font-weight:500;letter-spacing:.5px;font-style:italic}
+p{color:var(--text-secondary)}
+a{color:var(--accent-primary);text-decoration:none;transition:color .3s ease-out}
+a:hover{color:var(--accent-secondary)}
+img{max-width:100%}
+::-webkit-scrollbar{width:10px}
+::-webkit-scrollbar-track{background:var(--bg-secondary)}
+::-webkit-scrollbar-thumb{background:var(--accent-primary);border-radius:5px}
+.container{max-width:1200px;margin:0 auto;padding:0 20px}
+section{padding:60px 0}
+.btn{display:inline-block;background:transparent;border:1px solid var(--accent-primary);color:var(--accent-primary);padding:12px 24px;border-radius:4px;font-size:14px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;cursor:pointer;transition:all .3s ease-out;font-family:inherit}
+.btn:hover{border-color:var(--accent-secondary);color:var(--accent-secondary);opacity:.9;transform:scale(1.02)}
+.btn:active{transform:scale(.98)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.btn-solid{background:var(--accent-primary);color:var(--bg-primary)}
+.btn-solid:hover{background:var(--accent-secondary);color:var(--bg-primary)}
+.fade-in{opacity:0;transform:translateY(12px);transition:opacity .6s ease-in,transform .6s ease-in}
+.fade-in.visible{opacity:1;transform:none}
+.section-label{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--text-muted);margin-bottom:12px}
+.section-head{text-align:center;margin-bottom:48px}
+.section-head p{max-width:600px;margin:12px auto 0}
+/* NAV */
+nav{position:sticky;top:0;z-index:100;background:rgba(15,20,25,.96);border-bottom:1px solid var(--border-color);backdrop-filter:blur(8px)}
+.nav-inner{max-width:1200px;margin:0 auto;padding:16px 20px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:Merriweather,Georgia,serif;font-size:18px;letter-spacing:2px;color:var(--text-primary);font-style:italic}
+.logo span{color:var(--accent-primary)}
+.nav-links{display:flex;gap:28px;list-style:none;align-items:center}
+.nav-links a{color:var(--text-secondary);font-size:13px;letter-spacing:1px;text-transform:uppercase}
+.nav-links a:hover{color:var(--accent-secondary)}
+.cart-btn{position:relative;background:none;border:none;color:var(--accent-primary);cursor:pointer;font-size:14px;letter-spacing:1px;text-transform:uppercase;font-weight:600}
+.cart-count{background:var(--accent-primary);color:var(--bg-primary);border-radius:50%;font-size:11px;padding:1px 6px;margin-left:4px}
+.hamburger{display:none;background:none;border:none;color:var(--text-primary);font-size:24px;cursor:pointer}
+/* HERO */
+.hero{background:linear-gradient(135deg,#1a1f26 0%,#2d3748 50%,#1a1f26 100%);padding:80px 20px;text-align:center;border-bottom:1px solid var(--border-color)}
+.hero .kicker{font-size:16px;letter-spacing:1px;color:var(--text-secondary);margin-top:16px}
+.hero .sub{font-size:14px;line-height:1.6;color:var(--text-muted);max-width:600px;margin:16px auto 0}
+.hero .founder-note{font-size:15px;color:var(--accent-secondary);max-width:500px;margin:20px auto;font-style:italic;font-family:Merriweather,Georgia,serif}
+.hero-ctas{margin-top:28px;display:flex;gap:20px;justify-content:center;align-items:center;flex-wrap:wrap}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;max-width:900px;margin:48px auto 0}
+.metric b{display:block;font-size:24px;color:var(--accent-secondary)}
+.metric span{font-size:12px;color:var(--text-muted)}
+.social-banner{text-align:center;font-size:13px;color:var(--text-muted);padding:12px;background:var(--bg-secondary);border-bottom:1px solid var(--border-color);letter-spacing:1px}
+/* CARDS */
+.card{background:var(--bg-tertiary);border:1px solid var(--border-color);border-radius:4px;padding:24px;transition:all .3s ease-out}
+.card:hover{opacity:.95;transform:scale(1.01);border-color:var(--accent-primary)}
+.grid{display:grid;gap:24px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+/* QUIZ */
+#quiz{background:var(--bg-secondary)}
+.quiz-box{max-width:680px;margin:0 auto;background:var(--bg-tertiary);border:1px solid var(--border-color);border-radius:4px;padding:32px}
+.progress-track{height:4px;background:var(--bg-primary);border-radius:2px;margin-bottom:32px;overflow:hidden}
+.progress-fill{height:100%;width:0;background:var(--accent-primary);transition:width .5s ease-out}
+.quiz-q{font-size:18px;color:var(--text-primary);text-align:center;margin-bottom:24px;font-family:Georgia,serif}
+.quiz-opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.quiz-opt{background:var(--bg-secondary);border:1px solid var(--border-color);color:var(--text-secondary);padding:16px;border-radius:4px;cursor:pointer;font-size:14px;text-align:left;transition:all .3s ease-out;font-family:inherit}
+.quiz-opt:hover{border-color:var(--accent-primary);color:var(--text-primary)}
+.quiz-opt.selected{border-color:var(--accent-primary);background:rgba(155,179,212,.12);color:var(--accent-secondary)}
+.quiz-nav{margin-top:24px;text-align:center}
+.quiz-count{font-size:12px;color:var(--text-muted);text-align:center;margin-bottom:8px;letter-spacing:2px}
+/* RESULT */
+.result{display:none;text-align:center}
+.result h3{font-size:28px;font-family:Georgia,serif;font-weight:400;color:var(--text-primary)}
+.result .arch-tag{color:var(--accent-primary);font-size:14px;letter-spacing:2px;text-transform:uppercase;margin:8px 0 16px}
+.palette{display:flex;gap:12px;justify-content:center;margin:20px 0;flex-wrap:wrap}
+.swatch{width:64px}
+.swatch i{display:block;height:48px;border-radius:4px;border:1px solid var(--border-color)}
+.swatch span{font-size:10px;color:var(--text-muted)}
+.uniform-list{text-align:left;max-width:420px;margin:16px auto;list-style:none}
+.uniform-list li{padding:8px 0;border-bottom:1px solid var(--border-color);font-size:14px;color:var(--text-secondary);display:flex;justify-content:space-between;gap:12px}
+.uniform-list li b{color:var(--accent-secondary);font-weight:600;white-space:nowrap}
+.routine-box{background:var(--bg-secondary);border-left:2px solid var(--sage);padding:16px 20px;margin:20px auto;max-width:520px;text-align:left;font-size:14px;color:var(--text-secondary)}
+.email-capture{background:var(--bg-secondary);border:1px solid var(--accent-primary);border-radius:4px;padding:24px;max-width:480px;margin:28px auto}
+.email-capture input,.footer-signup input,.checkout-form input,.checkout-form select{width:100%;padding:12px;background:var(--bg-primary);border:1px solid var(--border-color);border-radius:4px;color:var(--text-primary);font-size:14px;margin:12px 0;font-family:inherit}
+.email-capture input:focus,.checkout-form input:focus{outline:none;border-color:var(--accent-primary)}
+.confirm-msg{color:var(--sage);font-size:14px;display:none;margin-top:8px}
+/* SHOP */
+.price{font-weight:700;font-size:14px;color:var(--accent-primary)}
+.badge{display:inline-block;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;border:1px solid var(--accent-primary);color:var(--accent-primary);padding:3px 8px;border-radius:4px;margin-bottom:10px}
+.product h3{font-size:16px;margin:6px 0}
+.product .benefit{font-size:13px;color:var(--text-secondary);margin-bottom:10px}
+.product ul{list-style:none;margin:10px 0;font-size:13px;color:var(--text-muted)}
+.product ul li{padding:3px 0}
+.product ul li::before{content:"— ";color:var(--accent-primary)}
+.product .quote{font-size:13px;color:var(--text-secondary);font-style:italic;margin:12px 0;border-top:1px solid var(--border-color);padding-top:12px;font-family:Merriweather,Georgia,serif}
+.product .btn{width:100%;margin-top:8px}
+.stars{color:var(--accent-secondary);font-size:12px;letter-spacing:2px}
+.billing-toggle{display:flex;gap:0;margin:10px 0;border:1px solid var(--border-color);border-radius:4px;overflow:hidden}
+.billing-toggle button{flex:1;background:var(--bg-secondary);border:none;color:var(--text-muted);padding:8px;font-size:12px;cursor:pointer;font-family:inherit}
+.billing-toggle button.active{background:var(--accent-primary);color:var(--bg-primary);font-weight:600}
+.price-table{width:100%;border-collapse:collapse;font-size:14px;margin-top:32px}
+.price-table th,.price-table td{border:1px solid var(--border-color);padding:12px;text-align:left;color:var(--text-secondary)}
+.price-table th{color:var(--accent-secondary);font-weight:600;letter-spacing:1px;font-size:12px;text-transform:uppercase;background:var(--bg-tertiary)}
+/* BUNDLES */
+#bundles{background:var(--bg-secondary)}
+.bundle .save{color:var(--sage);font-size:13px;font-weight:600}
+/* COLLECTIONS */
+.collection h3{font-size:17px}
+.collection .items{font-size:13px;color:var(--text-muted);margin:10px 0;list-style:none}
+.collection .items li{padding:4px 0;display:flex;justify-content:space-between;gap:8px}
+.collection .items li a{font-size:12px;white-space:nowrap}
+.collection .total{font-size:13px;color:var(--accent-secondary);border-top:1px solid var(--border-color);padding-top:10px;margin-top:6px}
+.affiliate-note{font-size:11px;color:var(--text-muted);text-align:center;margin-top:20px}
+/* LOOKBOOK */
+#lookbook{background:var(--bg-secondary)}
+.look{position:relative;overflow:hidden}
+.look .city{font-family:Merriweather,Georgia,serif;font-size:22px;color:var(--text-primary);font-style:italic}
+.look .tagline{font-size:13px;color:var(--accent-secondary);font-style:italic;margin:6px 0 12px;font-family:Merriweather,Georgia,serif}
+.look .look-palette{display:flex;gap:6px;margin:10px 0}
+.look .look-palette i{width:22px;height:22px;border-radius:50%;border:1px solid var(--border-color)}
+.look .outfits{list-style:none;font-size:13px;color:var(--text-secondary)}
+.look .outfits li{padding:5px 0;border-bottom:1px dashed var(--border-color)}
+.look .range{font-size:12px;color:var(--text-muted);margin-top:10px}
+/* STORY */
+.story-wrap{max-width:720px;margin:0 auto}
+.story-wrap p{margin-bottom:18px}
+.philosophy{font-family:Merriweather,Georgia,serif;font-size:24px;font-weight:300;letter-spacing:1px;color:var(--accent-secondary);text-align:center;margin:36px 0;line-height:1.5;font-style:italic}
+/* TESTIMONIALS */
+#testimonials{background:var(--bg-secondary)}
+.testi-card{max-width:640px;margin:0 auto;text-align:center;min-height:160px}
+.testi-card blockquote{font-family:Merriweather,Georgia,serif;font-size:19px;font-weight:300;color:var(--text-primary);line-height:1.6;font-style:italic}
+.testi-card cite{display:block;margin-top:14px;font-size:13px;color:var(--text-muted);font-style:normal}
+.testi-dots{display:flex;gap:8px;justify-content:center;margin-top:20px}
+.testi-dots button{width:8px;height:8px;border-radius:50%;border:none;background:var(--border-color);cursor:pointer;padding:0}
+.testi-dots button.active{background:var(--accent-primary)}
+/* FAQ */
+.faq-item{border-bottom:1px solid var(--border-color);max-width:760px;margin:0 auto}
+.faq-item button.faq-q{width:100%;background:none;border:none;color:var(--text-primary);font-size:16px;text-align:left;padding:18px 30px 18px 0;cursor:pointer;position:relative;font-family:Merriweather,Georgia,serif;letter-spacing:.5px;font-style:italic}
+.faq-q::after{content:"+";position:absolute;right:4px;color:var(--accent-primary);font-size:20px;transition:transform .3s ease-out}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease-out}
+.faq-item.open .faq-a{max-height:220px}
+.faq-a p{font-size:14px;padding-bottom:18px}
+/* CART DRAWER */
+.drawer{position:fixed;top:0;right:-420px;width:400px;max-width:92vw;height:100vh;background:var(--bg-secondary);border-left:1px solid var(--border-color);z-index:200;transition:right .3s ease-out;display:flex;flex-direction:column}
+.drawer.open{right:0}
+.drawer-head{display:flex;justify-content:space-between;align-items:center;padding:20px;border-bottom:1px solid var(--border-color)}
+.drawer-body{flex:1;overflow-y:auto;padding:20px}
+.drawer-foot{padding:20px;border-top:1px solid var(--border-color)}
+.cart-item{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--border-color);font-size:14px}
+.cart-item .qty{display:flex;gap:8px;align-items:center}
+.cart-item .qty button{background:none;border:1px solid var(--border-color);color:var(--text-secondary);width:24px;height:24px;border-radius:4px;cursor:pointer}
+.cart-item .rm{background:none;border:none;color:var(--text-muted);cursor:pointer;font-size:16px}
+.totals{font-size:14px;color:var(--text-secondary)}
+.totals div{display:flex;justify-content:space-between;padding:4px 0}
+.totals .grand{color:var(--accent-secondary);font-weight:700;border-top:1px solid var(--border-color);margin-top:6px;padding-top:10px}
+.coupon-row{display:flex;gap:8px;margin:10px 0}
+.coupon-row input{flex:1;padding:8px;background:var(--bg-primary);border:1px solid var(--border-color);border-radius:4px;color:var(--text-primary);font-size:13px}
+.close-x{background:none;border:none;color:var(--text-secondary);font-size:22px;cursor:pointer}
+/* MODALS */
+.overlay{position:fixed;inset:0;background:rgba(15,20,25,.85);z-index:300;display:none;align-items:center;justify-content:center;padding:20px}
+.overlay.open{display:flex}
+.modal{background:var(--bg-secondary);border:1px solid var(--border-color);border-radius:4px;padding:32px;max-width:520px;width:100%;max-height:90vh;overflow-y:auto;position:relative}
+.modal .close-x{position:absolute;top:12px;right:16px}
+.upsell-box{background:var(--bg-tertiary);border:1px dashed var(--accent-primary);border-radius:4px;padding:14px;font-size:13px;color:var(--text-secondary);margin:14px 0}
+/* CHATBOT */
+.chat-fab{position:fixed;bottom:24px;right:24px;z-index:150;width:56px;height:56px;border-radius:50%;background:var(--accent-primary);color:var(--bg-primary);border:none;font-size:22px;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.4);transition:all .3s ease-out}
+.chat-fab:hover{transform:scale(1.05)}
+.chat-panel{position:fixed;bottom:92px;right:24px;width:340px;max-width:90vw;height:440px;background:var(--bg-secondary);border:1px solid var(--border-color);border-radius:4px;z-index:150;display:none;flex-direction:column;overflow:hidden}
+.chat-panel.open{display:flex}
+.chat-head{padding:14px 16px;border-bottom:1px solid var(--border-color);font-size:13px;letter-spacing:1px;text-transform:uppercase;color:var(--accent-secondary);display:flex;justify-content:space-between;align-items:center}
+.chat-msgs{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px}
+.msg{max-width:85%;padding:10px 12px;border-radius:4px;font-size:13px;line-height:1.5;animation:msgIn .3s ease-out}
+@keyframes msgIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.msg.bot{background:var(--bg-tertiary);color:var(--text-secondary);align-self:flex-start}
+.msg.user{background:var(--accent-primary);color:var(--bg-primary);align-self:flex-end}
+.chat-quick{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 8px}
+.chat-quick button{background:none;border:1px solid var(--border-color);color:var(--text-muted);font-size:11px;padding:4px 8px;border-radius:10px;cursor:pointer}
+.chat-quick button:hover{border-color:var(--accent-primary);color:var(--accent-secondary)}
+.chat-input{display:flex;border-top:1px solid var(--border-color)}
+.chat-input input{flex:1;background:var(--bg-primary);border:none;padding:12px;color:var(--text-primary);font-size:13px}
+.chat-input input:focus{outline:none}
+.chat-input button{background:none;border:none;color:var(--accent-primary);padding:0 16px;cursor:pointer;font-weight:600}
+/* TOAST */
+.toast{position:fixed;bottom:24px;left:24px;background:var(--bg-tertiary);border:1px solid var(--border-color);border-left:2px solid var(--sage);border-radius:4px;padding:12px 16px;font-size:13px;color:var(--text-secondary);z-index:160;opacity:0;transform:translateY(10px);transition:all .3s ease-out;pointer-events:none}
+.toast.show{opacity:1;transform:none}
+/* FOOTER */
+footer{background:var(--bg-secondary);border-top:1px solid var(--border-color);padding:48px 0 24px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px;max-width:1200px;margin:0 auto;padding:0 20px}
+.footer-grid h4{font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--accent-secondary);margin-bottom:12px}
+.footer-grid ul{list-style:none;font-size:13px}
+.footer-grid ul li{padding:4px 0}
+.footer-signup p{font-size:13px}
+.copyright{text-align:center;font-size:12px;color:var(--text-muted);margin-top:36px;padding:0 20px}
+/* RESPONSIVE */
+@media(max-width:1024px){.grid-4{grid-template-columns:repeat(2,1fr)}.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:768px){
+  h1{font-size:34px}h2{font-size:24px}
+  section{padding:40px 0}
+  .hero{padding:60px 20px}
+  .metrics{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg-secondary);flex-direction:column;padding:20px;border-bottom:1px solid var(--border-color);gap:16px}
+  .nav-links.open{display:flex}
+  .hamburger{display:block}
+  .quiz-opts{grid-template-columns:1fr}
+  .btn{width:100%;text-align:center}
+  .hero-ctas .btn{width:auto}
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="social-banner">1,000+ professionals discovering their style &nbsp;•&nbsp; ★ 4.9/5 average rating</div>
+<nav>
+  <div class="nav-inner">
+    <a href="#home" class="logo">EFFORTLESS <span>ELEGANCE</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#quiz">Quiz</a></li>
+      <li><a href="#shop">Shop</a></li>
+      <li><a href="#collections">Collections</a></li>
+      <li><a href="#lookbook">Lookbook</a></li>
+      <li><a href="#story">Story</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <div style="display:flex;gap:16px;align-items:center">
+      <button class="cart-btn" onclick="toggleCart(true)" aria-label="Open cart">Cart<span class="cart-count" id="cartCount">0</span></button>
+      <button class="hamburger" onclick="document.getElementById('navLinks').classList.toggle('open')" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <svg viewBox="0 0 600 120" style="width:100%;max-width:400px;height:auto;margin:0 auto 30px;opacity:.15" aria-hidden="true">
+    <circle cx="60" cy="60" r="50" fill="none" stroke="#d8a8c4" stroke-width="1"/>
+    <circle cx="300" cy="60" r="50" fill="none" stroke="#d8a8c4" stroke-width="1"/>
+    <circle cx="540" cy="60" r="50" fill="none" stroke="#d8a8c4" stroke-width="1"/>
+    <path d="M 70 40 Q 80 50 70 60 Q 80 70 70 80" stroke="#d8a8c4" fill="none" stroke-width="2"/>
+    <path d="M 310 40 Q 320 50 310 60 Q 320 70 310 80" stroke="#d8a8c4" fill="none" stroke-width="2"/>
+    <path d="M 550 40 Q 560 50 550 60 Q 560 70 550 80" stroke="#d8a8c4" fill="none" stroke-width="2"/>
+  </svg>
+  <h1 class="fade-in">Dress Your Intelligence</h1>
+  <p class="kicker fade-in">Intelligence is the ultimate accessory. Dress accordingly.</p>
+  <p class="sub fade-in">Expert-backed elegance using accessible brands — Walmart, Target, H&amp;M, Uniqlo. Four archetypes. Capsule wardrobes. Ten-minute mornings. A system, not luck.</p>
+  <p class="founder-note fade-in">"I spent 20 years upgrading wardrobes for executives and creative leaders. I watched James go from startup founder to CFO, and Victoria from junior designer to creative director. Their clothes changed before their titles did. I realized: elegance is a system, not luck. So I built it."</p>
+  <div class="hero-ctas fade-in">
+    <a href="#quiz" class="btn btn-solid">Discover Your Style</a>
+    <a href="#collections">Explore Collections</a>
+  </div>
+  <div class="metrics fade-in">
+    <div class="metric"><b>4</b><span>Style Archetypes</span></div>
+    <div class="metric"><b>25–35</b><span>Capsule Pieces</span></div>
+    <div class="metric"><b>10 min</b><span>Morning Routine</span></div>
+    <div class="metric"><b>&lt;$300</b><span>Complete Wardrobe</span></div>
+  </div>
+</header>
+
+<!-- QUIZ -->
+<section id="quiz">
+  <div class="container">
+    <svg viewBox="0 0 400 80" style="width:100%;max-width:300px;height:auto;margin:0 auto 30px;opacity:.12" aria-hidden="true">
+      <rect x="30" y="20" width="60" height="60" fill="none" stroke="#d8a8c4" stroke-width="1"/>
+      <rect x="170" y="20" width="60" height="60" fill="none" stroke="#d8a8c4" stroke-width="1"/>
+      <rect x="310" y="20" width="60" height="60" fill="none" stroke="#d8a8c4" stroke-width="1"/>
+      <circle cx="60" cy="50" r="3" fill="#d8a8c4"/>
+      <circle cx="200" cy="50" r="3" fill="#d8a8c4"/>
+      <circle cx="340" cy="50" r="3" fill="#d8a8c4"/>
+    </svg>
+    <div class="section-head fade-in">
+      <div class="section-label">Free — 2 Minutes</div>
+      <h2>Find Your Archetype</h2>
+      <p>Eight questions. One clarified direction. Your personal brand blueprint — with a color palette and seven essential pieces you can buy this week.</p>
+    </div>
+    <div class="quiz-box fade-in">
+      <div id="quizFlow">
+        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+        <div class="quiz-count" id="quizCount">QUESTION 1 OF 8</div>
+        <div class="quiz-q" id="quizQ"></div>
+        <div class="quiz-opts" id="quizOpts"></div>
+        <div class="quiz-nav"><button class="btn" id="quizNext" style="display:none" onclick="nextQuestion()">Next</button></div>
+      </div>
+      <div class="result" id="quizResult">
+        <div class="section-label">Your Archetype</div>
+        <h3 id="archName"></h3>
+        <div class="arch-tag" id="archTag"></div>
+        <p id="archDesc" style="max-width:520px;margin:0 auto;font-size:15px"></p>
+        <p style="font-size:13px;color:var(--text-muted);margin-top:10px" id="archRef"></p>
+        <h3 style="font-size:16px;margin-top:28px">Your Color Palette</h3>
+        <div class="palette" id="archPalette"></div>
+        <h3 style="font-size:16px;margin-top:20px">Your Uniform — 7 Essential Pieces</h3>
+        <ul class="uniform-list" id="archUniform"></ul>
+        <div class="routine-box"><b style="color:var(--sage)">The 10-Minute Protocol:</b> 1 min: select outfit (3 combinations memorized). 3 min: shower, skincare, sunscreen. 2 min: minimal jewelry. 3 min: hair, no styling. 1 min: exit.</div>
+        <div class="email-capture">
+          <h3 style="font-size:17px">Get your free personalized guide</h3>
+          <p style="font-size:13px">Your archetype + color palette + 7 essential pieces + where to buy them.</p>
+          <input type="email" id="quizEmail" placeholder="your@email.com" aria-label="Email address">
+          <button class="btn btn-solid" style="width:100%" onclick="captureEmail('quizEmail','quizConfirm')">Send Me My Guide</button>
+          <p class="confirm-msg" id="quizConfirm">Check your inbox in 30 seconds.</p>
+        </div>
+        <div class="hero-ctas">
+          <a href="#shop" class="btn">Shop For My Archetype</a>
+          <button class="btn" onclick="shareArchetype()">Share My Archetype</button>
+          <button class="btn" onclick="restartQuiz()">Retake Quiz</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SHOP -->
+<section id="shop">
+  <div class="container">
+    <svg viewBox="0 0 400 100" style="width:100%;max-width:320px;height:auto;margin:0 auto 30px;opacity:.12" aria-hidden="true">
+      <g><rect x="40" y="40" width="40" height="50" fill="none" stroke="#d8a8c4" stroke-width="1.5"/><text x="60" y="75" font-size="24" fill="#d8a8c4" text-anchor="middle">$</text></g>
+      <g><rect x="180" y="30" width="40" height="60" fill="none" stroke="#d8a8c4" stroke-width="1.5"/><text x="200" y="70" font-size="24" fill="#d8a8c4" text-anchor="middle">$</text></g>
+      <g><rect x="320" y="20" width="40" height="70" fill="none" stroke="#d8a8c4" stroke-width="1.5"/><text x="340" y="70" font-size="24" fill="#d8a8c4" text-anchor="middle">$</text></g>
+    </svg>
+    <div class="section-head fade-in">
+      <div class="section-label">The System</div>
+      <h2>Products Built For Clarity</h2>
+      <p>Start free. Upgrade when ready. Every product is a step in the same system — expert-backed, budget-brand, zero hype.</p>
+    </div>
+    <div class="grid grid-3" id="productGrid"></div>
+    <div class="fade-in" style="overflow-x:auto">
+      <table class="price-table" aria-label="Pricing summary">
+        <thead><tr><th>Product</th><th>Price</th><th>Format</th><th>Best For</th></tr></thead>
+        <tbody>
+          <tr><td>Archetype Guide</td><td>FREE</td><td>PDF</td><td>Starting point</td></tr>
+          <tr><td>7-Day Quick Start</td><td>$17</td><td>PDF</td><td>Quick proof</td></tr>
+          <tr><td>90-Day Tracker</td><td>$27</td><td>Interactive</td><td>Habit building</td></tr>
+          <tr><td>Capsule Blueprint</td><td>$37</td><td>PDF + Video</td><td>Full wardrobe</td></tr>
+          <tr><td>Archetype Workbook</td><td>$47</td><td>Fillable + Video</td><td>Deep work</td></tr>
+          <tr><td>Blueprint of Elegance</td><td>$97</td><td>Complete System</td><td>Everything</td></tr>
+          <tr><td>The Society</td><td>$27/mo or $247/yr</td><td>Membership</td><td>Ongoing support</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- BUNDLES -->
+<section id="bundles">
+  <div class="container">
+    <div class="section-head fade-in">
+      <div class="section-label">Bundles</div>
+      <h2>Choose Your Path</h2>
+    </div>
+    <div class="grid grid-3">
+      <div class="card bundle fade-in">
+        <div class="badge">Start Here</div>
+        <h3>Quick Start + Capsule Blueprint</h3>
+        <p class="benefit" style="font-size:13px;margin:8px 0">Results fast. One week of outfits, then a full wardrobe plan.</p>
+        <p class="price">$54</p>
+        <p style="font-size:13px;margin:8px 0">7-Day Quick Start ($17) + Capsule Blueprint ($37). Best for: "I want results fast."</p>
+        <button class="btn" onclick="addBundle('start')">Add Bundle</button>
+      </div>
+      <div class="card bundle fade-in">
+        <div class="badge">Go Deep</div>
+        <h3>All Three Digital Products</h3>
+        <p class="benefit" style="font-size:13px;margin:8px 0">Everything you need, one price.</p>
+        <p class="price">$71 <s style="color:var(--text-muted);font-weight:400">$101</s> <span class="save">Save $30</span></p>
+        <p style="font-size:13px;margin:8px 0">Quick Start + 90-Day Tracker + Archetype Workbook. Best for: "I want to master this system."</p>
+        <button class="btn" onclick="addBundle('deep')">Add Bundle</button>
+      </div>
+      <div class="card bundle fade-in">
+        <div class="badge">Complete System</div>
+        <h3>Blueprint + 3 Months Society</h3>
+        <p class="benefit" style="font-size:13px;margin:8px 0">System + ongoing support.</p>
+        <p class="price">$189 <s style="color:var(--text-muted);font-weight:400">$221</s> <span class="save">Save $32</span></p>
+        <p style="font-size:13px;margin:8px 0">Blueprint of Elegance ($97) + 3 months membership. Best for: "I'm investing in myself."</p>
+        <button class="btn" onclick="addBundle('complete')">Add Bundle</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COLLECTIONS -->
+<section id="collections">
+  <div class="container">
+    <svg viewBox="0 0 400 100" style="width:100%;max-width:300px;height:auto;margin:0 auto 30px;opacity:.12" aria-hidden="true">
+      <path d="M 40 30 L 60 30 L 65 70 L 35 70 Z" fill="none" stroke="#d8a8c4" stroke-width="1.5"/>
+      <path d="M 170 30 L 190 30 L 195 70 L 165 70 Z" fill="none" stroke="#d8a8c4" stroke-width="1.5"/>
+      <path d="M 300 30 L 320 30 L 325 70 L 295 70 Z" fill="none" stroke="#d8a8c4" stroke-width="1.5"/>
+      <line x1="50" y1="45" x2="50" y2="55" stroke="#d8a8c4" stroke-width="1"/>
+      <line x1="180" y1="45" x2="180" y2="55" stroke="#d8a8c4" stroke-width="1"/>
+      <line x1="310" y1="45" x2="310" y2="55" stroke="#d8a8c4" stroke-width="1"/>
+    </svg>
+    <div class="section-head fade-in">
+      <div class="section-label">Curated Collections</div>
+      <h2>Strategic Shopping Guides</h2>
+      <p>Every piece tested for quality, fit, and price. Budget brands, expert standards.</p>
+    </div>
+    <div class="grid grid-3" id="collectionGrid"></div>
+    <p class="affiliate-note">Some links are affiliate links. Recommendations are selected on merit; commissions never change the standard.</p>
+  </div>
+</section>
+
+<!-- LOOKBOOK -->
+<section id="lookbook">
+  <div class="container">
+    <svg viewBox="0 0 400 80" style="width:100%;max-width:280px;height:auto;margin:0 auto 30px;opacity:.12" aria-hidden="true">
+      <circle cx="50" cy="40" r="25" fill="none" stroke="#d8a8c4" stroke-width="1.5"/>
+      <circle cx="150" cy="40" r="25" fill="none" stroke="#d8a8c4" stroke-width="1.5"/>
+      <circle cx="250" cy="40" r="25" fill="none" stroke="#d8a8c4" stroke-width="1.5"/>
+      <circle cx="350" cy="40" r="25" fill="none" stroke="#d8a8c4" stroke-width="1.5"/>
+      <line x1="75" y1="40" x2="125" y2="40" stroke="#d8a8c4" stroke-width="1"/>
+      <line x1="175" y1="40" x2="225" y2="40" stroke="#d8a8c4" stroke-width="1"/>
+      <line x1="275" y1="40" x2="325" y2="40" stroke="#d8a8c4" stroke-width="1"/>
+    </svg>
+    <div class="section-head fade-in">
+      <div class="section-label">Cinematic Lookbook</div>
+      <h2>Four Fashion Capitals</h2>
+      <p>Study the codes. Recreate them at accessible prices with your capsule.</p>
+    </div>
+    <div class="grid grid-2" id="lookGrid"></div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section id="story">
+  <div class="container story-wrap fade-in">
+    <svg viewBox="0 0 400 120" style="width:100%;max-width:280px;height:auto;margin:0 auto 30px;opacity:.12" aria-hidden="true">
+      <rect x="80" y="20" width="240" height="80" fill="none" stroke="#d8a8c4" stroke-width="1.5" rx="4"/>
+      <line x1="100" y1="45" x2="340" y2="45" stroke="#d8a8c4" stroke-width="1"/>
+      <line x1="100" y1="60" x2="340" y2="60" stroke="#d8a8c4" stroke-width="1"/>
+      <line x1="100" y1="75" x2="320" y2="75" stroke="#d8a8c4" stroke-width="1"/>
+      <line x1="100" y1="90" x2="280" y2="90" stroke="#d8a8c4" stroke-width="1"/>
+    </svg>
+    <div class="section-head">
+      <div class="section-label">Founder Story</div>
+      <h2>Why I Built This System</h2>
+    </div>
+    <p>I spent 20 years upgrading wardrobes for ambitious professionals and creative leaders. I watched James ascend from startup founder to CFO, Victoria transition from junior designer to creative director, and Marcus become the youngest partner at his firm. Every promotion was preceded by a wardrobe upgrade. I realized: elegance is a system, not genetics or luck.</p>
+    <p>Then I looked around at the emerging professionals I mentored. They thought trends = relevance. They wore fast fashion to interviews. Most didn't understand that how you dress is a conversation before you speak — that intelligence should be visible in every piece you choose.</p>
+    <p>I built this system to prove one thing: <b style="color:var(--text-primary)">intelligence should be reflected in how you dress.</b></p>
+    <p>I'm not teaching trends. I'm teaching respect. The respect you give yourself and the respect you show others when you show up intentional, elegant, refined. Not because you're trying to impress anyone — because you understand that your appearance is an extension of your thinking.</p>
+    <p>This system isn't about money. It's about intention. $25 Walmart basics can look $250 when styled strategically. Elegance is a system, not luck. Professionals deserve clarity, not Instagram chaos. They deserve to look intentional in 10 minutes, not 30.</p>
+    <div class="philosophy">"Elegance is not expensive; it's intentional."</div>
+    <p><b style="color:var(--accent-secondary)">The mission:</b> Help busy professionals dress smarter than their paycheck. Teach that intelligence should be visible in every choice. Prove that expert-backed style is accessible to everyone.</p>
+    <p style="font-size:13px;color:var(--text-muted)">Founded 2026. Built for professionals who refuse to dress average.</p>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="container fade-in">
+    <div class="section-head">
+      <div class="section-label">Real Professionals</div>
+      <h2>What They're Saying</h2>
+      <p class="stars">★★★★★ &nbsp;4.9/5 average</p>
+    </div>
+    <div class="testi-card" id="testiCard" aria-live="polite">
+      <blockquote id="testiQuote"></blockquote>
+      <cite id="testiCite"></cite>
+    </div>
+    <div class="testi-dots" id="testiDots"></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container fade-in">
+    <div class="section-head">
+      <div class="section-label">Questions</div>
+      <h2>FAQ</h2>
+    </div>
+    <div id="faqList"></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-signup">
+      <h4>Get Weekly Style Tips</h4>
+      <p>One email per week. No spam. Strategies only.</p>
+      <input type="email" id="footerEmail" placeholder="your@email.com" aria-label="Email for newsletter">
+      <button class="btn" onclick="captureEmail('footerEmail','footerConfirm')">Subscribe</button>
+      <p class="confirm-msg" id="footerConfirm">Thanks! Check your inbox.</p>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#quiz">Archetype Quiz</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#collections">Collections</a></li>
+        <li><a href="#lookbook">Lookbook</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#story">Founder Story</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="copyright">© 2026 Effortless Elegance System™ — Dress Your Intelligence. Digital products are delivered instantly and non-refundable. Membership cancels anytime, no questions asked.</p>
+</footer>
+
+<!-- CART DRAWER -->
+<aside class="drawer" id="cartDrawer" aria-label="Shopping cart">
+  <div class="drawer-head"><h3>Your Cart</h3><button class="close-x" onclick="toggleCart(false)" aria-label="Close cart">×</button></div>
+  <div class="drawer-body" id="cartItems"></div>
+  <div class="drawer-foot">
+    <div class="coupon-row"><input id="couponInput" placeholder="Coupon code (try QUIZ10)" aria-label="Coupon code"><button class="btn" style="width:auto;padding:8px 14px" onclick="applyCoupon()">Apply</button></div>
+    <div class="totals" id="cartTotals"></div>
+    <div class="upsell-box" id="cartUpsell"></div>
+    <button class="btn btn-solid" style="width:100%;margin-top:10px" onclick="openCheckout()">Proceed to Checkout</button>
+    <button class="btn" style="width:100%;margin-top:8px;border:none" onclick="toggleCart(false)">Continue Shopping</button>
+  </div>
+</aside>
+
+<!-- CHECKOUT MODAL -->
+<div class="overlay" id="checkoutOverlay">
+  <div class="modal">
+    <button class="close-x" onclick="closeOverlay('checkoutOverlay')" aria-label="Close">×</button>
+    <div id="checkoutFormWrap">
+      <h3>Checkout</h3>
+      <form class="checkout-form" onsubmit="placeOrder(event)">
+        <label for="coEmail" style="font-size:13px;color:var(--text-muted)">Email</label>
+        <input type="email" id="coEmail" required placeholder="your@email.com">
+        <label for="coCity" style="font-size:13px;color:var(--text-muted)">City</label>
+        <input type="text" id="coCity" required placeholder="City">
+        <div style="display:flex;gap:10px">
+          <input type="text" id="coState" required placeholder="State" style="flex:1">
+          <input type="text" id="coZip" required placeholder="ZIP" style="flex:1" pattern="[0-9]{5}">
+        </div>
+        <label for="coPay" style="font-size:13px;color:var(--text-muted)">Payment method</label>
+        <select id="coPay" required><option>Visa</option><option>Mastercard</option><option>Amex</option></select>
+        <div class="totals" id="checkoutTotals" style="margin:12px 0"></div>
+        <button type="submit" class="btn btn-solid" style="width:100%">Place Order</button>
+      </form>
+    </div>
+    <div id="orderConfirm" style="display:none;text-align:center">
+      <div class="section-label" style="color:var(--sage)">Order Confirmed</div>
+      <h3 id="orderNumber"></h3>
+      <p style="font-size:14px;margin:12px 0">Your order has been confirmed. A confirmation email is on its way.</p>
+      <ul class="uniform-list" id="orderDownloads"></ul>
+      <div class="routine-box"><b style="color:var(--sage)">What's next:</b> Download your guide. Read the first 3 pages today. Take one action before tomorrow.</div>
+      <div class="upsell-box">Not a member yet? <b>Join The Society</b> for monthly strategies + community. <a href="#shop" onclick="closeOverlay('checkoutOverlay')">Explore membership →</a></div>
+      <button class="btn" onclick="closeOverlay('checkoutOverlay')">Done</button>
+    </div>
+  </div>
+</div>
+
+<!-- EXIT INTENT -->
+<div class="overlay" id="exitOverlay">
+  <div class="modal" style="text-align:center">
+    <button class="close-x" onclick="closeOverlay('exitOverlay')" aria-label="Close">×</button>
+    <h3>Wait — I have a free gift for you</h3>
+    <p style="font-size:14px;margin:12px 0">Get your archetype guide + the top 5 budget stores for your style.</p>
+    <input type="email" id="exitEmail" placeholder="your@email.com" aria-label="Email address" style="width:100%;padding:12px;background:var(--bg-primary);border:1px solid var(--border-color);border-radius:4px;color:var(--text-primary);margin:12px 0">
+    <button class="btn btn-solid" style="width:100%" onclick="captureEmail('exitEmail','exitConfirm')">Yes, Send My Guide</button>
+    <p class="confirm-msg" id="exitConfirm">Check your inbox in 30 seconds.</p>
+  </div>
+</div>
+
+<!-- CHATBOT -->
+<button class="chat-fab" onclick="toggleChat()" aria-label="Open AI stylist chat">✦</button>
+<div class="chat-panel" id="chatPanel">
+  <div class="chat-head">AI Stylist <button class="close-x" style="font-size:16px" onclick="toggleChat()" aria-label="Close chat">×</button></div>
+  <div class="chat-msgs" id="chatMsgs"></div>
+  <div class="chat-quick" id="chatQuick"></div>
+  <div class="chat-input">
+    <input id="chatInput" placeholder="Ask about archetypes, pricing..." aria-label="Chat message" onkeydown="if(event.key==='Enter')sendChat()">
+    <button onclick="sendChat()" aria-label="Send">→</button>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<script>
+/* ============ DATA ============ */
+const ARCHETYPES = {
+  MP:{name:"The Modern Professional",tag:"Sharp lines. Strategic color. Elevated basics.",
+    desc:"Modern Professional means clean silhouettes, intentional color, and polished basics. You dress to command respect without demanding attention. Your uniform is tailored yet accessible.",
+    ref:"Serena Williams, Tim Cook energy — sharp, intentional, respected.",
+    palette:[["#2d3748","Charcoal"],["#f0f4f8","White"],["#9bb3d4","Pastel Blue"],["#6B9080","Soft Sage"],["#f5f0e6","Cream"]],
+    uniform:[["White cotton blazer","$25 Target"],["Dark wash straight-leg jeans","$35 Walmart"],["Cashmere-like sweater","$12 H&M"],["White cotton t-shirt","$8 Uniqlo"],["Minimal leather belt","$18 Amazon"],["Black leather flats","$22 H&M"],["Small structured bag","$28 Target"]]},
+  QA:{name:"The Quiet Authority",tag:"Executive presence. Timeless pieces. Minimal statement.",
+    desc:"Quiet Authority means presence without noise. Timeless tailoring, restrained color, one refined signal at a time. You walk in and the room adjusts.",
+    ref:"Cate Blanchett, Barack Obama energy — composed, deliberate, unhurried.",
+    palette:[["#1a1f26","Deep Charcoal"],["#233044","Navy"],["#f5f0e6","Cream"],["#a0aec0","Stone Gray"],["#f0f4f8","Soft White"]],
+    uniform:[["Structured dark blazer","$32 H&M"],["Tailored trousers","$28 Uniqlo"],["Merino-style crewneck","$20 Uniqlo"],["Crisp white shirt","$15 Target"],["Leather-look loafers","$30 Walmart"],["Slim classic watch","$25 Amazon"],["Minimal tote","$30 Target"]]},
+  CS:{name:"The Creative Sophisticate",tag:"Artistic flair. Texture and pattern. Confident individuality.",
+    desc:"Creative Sophisticate means intentional expression. Texture, pattern, and one personal signature per outfit — grounded by refined basics so the flair reads as taste, not costume.",
+    ref:"Zadie Smith, Pharrell energy — original, curated, unmistakably personal.",
+    palette:[["#4a4458","Muted Plum"],["#6B9080","Sage"],["#c9a86a","Warm Ochre"],["#2d3748","Charcoal"],["#f5f0e6","Cream"]],
+    uniform:[["Textured knit cardigan","$24 Target"],["Wide-leg trousers","$30 H&M"],["Patterned silk-feel scarf","$14 Etsy"],["Neutral base tee","$8 Uniqlo"],["Statement earrings (one pair)","$12 Etsy"],["Suede-look ankle boots","$34 Walmart"],["Structured crossbody bag","$26 Amazon"]]},
+  RM:{name:"The Refined Minimalist",tag:"Restraint. Monochrome mastery. Quality over quantity.",
+    desc:"Refined Minimalist means subtraction as a discipline. Monochrome palettes, precise fit, zero excess. Every piece earns its place; nothing is decorative.",
+    ref:"Phoebe Philo, Jony Ive energy — pure, exact, quietly confident.",
+    palette:[["#0f1419","Ink"],["#2d3748","Graphite"],["#a0aec0","Fog Gray"],["#f0f4f8","Soft White"],["#e8e4dc","Bone"]],
+    uniform:[["Boxy white shirt","$18 Uniqlo"],["Straight black trousers","$28 Uniqlo"],["Fine-gauge black knit","$16 H&M"],["White minimal sneakers","$30 Target"],["Charcoal overshirt","$25 H&M"],["Thin silver-tone chain","$10 Amazon"],["Unstructured black tote","$24 Walmart"]]}
+};
+const QUESTIONS = [
+  {q:"Where do you spend your work hours?",opts:["Corporate office","Creative field","Remote / mixed","Flexible / varied"],map:["MP","CS","RM","QA"]},
+  {q:"What feeling do you want to project?",opts:["Command respect","Build trust","Express creativity","Maintain simplicity"],map:["QA","MP","CS","RM"]},
+  {q:"Which palette resonates?",opts:["Bright, energizing","Neutral, grounded","Muted, subtle","Monochrome, pure"],map:["MP","QA","CS","RM"]},
+  {q:"How does your day unfold?",opts:["Structured, predictable","Flexible, adaptive","Active, dynamic","Contemplative, focused"],map:["MP","CS","QA","RM"]},
+  {q:"Morning routine reality?",opts:["I'm rushed (5 mins max)","Moderate (10–15 mins)","Flexible (20+ mins)","Not applicable"],map:["MP","QA","CS","RM"]},
+  {q:"Your default aesthetic?",opts:["Classic, timeless","Trendy, current","Eclectic, unique","Minimal, restrained"],map:["QA","MP","CS","RM"]},
+  {q:"Where are you career-wise?",opts:["Early career, building foundation","Mid-career, established","Senior, influencer role","Transitioning, exploring"],map:["MP","CS","QA","RM"]},
+  {q:"Fit priorities?",opts:["I love my silhouette","I'm neutral about it","I prefer strategic dressing","Fit clarity is key"],map:["CS","RM","QA","MP"]}
+];
+const PRODUCTS = [
+  {id:"guide",name:"The Archetype Guide",price:0,format:"PDF — Free",benefit:"What you are + color palette + 7 essential pieces + where to buy them.",
+   bullets:["Your archetype, clarified","Full color palette","7 essential pieces","Budget store list"],
+   quote:"\"Finally, someone teaching elegance as strategy, not luxury.\" — James, 42",cta:"Get Free via Quiz",free:true},
+  {id:"quickstart",name:"The 7-Day Quick Start",price:17,format:"PDF",benefit:"Turn $50 worth of basics into a week of outfits.",
+   bullets:["7 outfit combinations, one capsule","Descriptions + shopping links","Immediate proof it works","No decisions required"],
+   quote:"\"I cut my morning routine from 30 mins to 10. Same polish.\" — Michelle, 38"},
+  {id:"tracker",name:"The 90-Day Elegance Tracker",price:27,format:"Fillable PDF + Sheets",benefit:"Proof that you're refining your style.",
+   bullets:["Daily outfit log","Weekly reflection prompts","Workhorse-piece notes","90-day pattern recap"],
+   quote:"\"I'm teaching my daughter that elegance matters more than trends.\" — Rebecca, 50"},
+  {id:"capsule",name:"The Capsule Blueprint",price:37,format:"PDF + Video",benefit:"Build a complete wardrobe under $300.",
+   bullets:["25–35 piece archetype wardrobe","Specific color combinations","Day + night + seasonal pairings","Budget-brand shopping list"],
+   quote:"\"Walmart pieces. Designer look. This actually works.\" — Angela, 31"},
+  {id:"workbook",name:"The Archetype Workbook",price:47,format:"Fillable PDF + 6 Videos",benefit:"Deep work: audit, plan, refine.",
+   bullets:["Closet audit + palette templates","Weekly outfit planner","Seasonal refresh checklist","6 tutorials: fit, fabric, color, accessories, styling, grooming"],
+   quote:"\"Cut wardrobe budget by 60%, get more compliments.\" — Sarah, 34"},
+  {id:"blueprint",name:"The Blueprint of Elegance",price:97,format:"Complete System",benefit:"The 25-page masterclass. Everything, one purchase.",
+   bullets:["All 4 archetype breakdowns","Silhouette, color, proportion, fabric, care","Capsules + outfit formulas","Bonus: Budget Brand Breakdown"],
+   quote:"\"This is the system I've been looking for for 20 years.\" — Michael, 55"},
+  {id:"society",name:"The Society Membership",price:27,priceAnnual:247,format:"Membership",benefit:"Monthly strategies. Real professionals. No hype.",
+   bullets:["Monthly theme + seasonal guides","Private community + live Q&A","Expert interviews + insider tips","10% off all products, cancel anytime"],
+   quote:"\"Finally, a community that gets elegance. I feel less alone.\" — Linda, 48",membership:true}
+];
+const BUNDLES = {
+  start:{name:"Bundle: Start Here",price:54},
+  deep:{name:"Bundle: Go Deep (All 3 Digital)",price:71},
+  complete:{name:"Bundle: Complete System",price:189}
+};
+const COLLECTIONS = [
+  {title:"The Modern Professional's Budget Wardrobe Under $200",copy:"Ten pieces. Four stores. One complete starter pack.",
+   items:[["White cotton blazer — Target","$25"],["Straight-leg jeans — Walmart","$35"],["White tee 2-pack — Uniqlo","$16"],["Knit sweater — H&M","$12"],["Leather belt — Amazon","$18"],["Black flats — H&M","$22"],["Structured bag — Target","$28"],["Trench-style coat — H&M","$40"]],total:"Complete outfit starter pack under $200"},
+  {title:"Skincare That Actually Works",copy:"Science-backed, affordable. Skincare without the 12-step hype.",
+   items:[["Gentle cleanser — CeraVe","$12"],["Daily moisturizer — Cetaphil","$14"],["SPF 30+ sunscreen — drugstore","$11"],["Vitamin C serum — The Ordinary","$9"],["Night retinol — drugstore","$18"]],total:"Complete routine under $75"},
+  {title:"Makeup for the Intelligent Professional",copy:"5-minute soft glam. Soft, polished, no contouring required.",
+   items:[["Light-coverage foundation","$14"],["Cream blush","$8"],["Neutral eyeshadow","$10"],["Mascara","$9"],["Brow gel","$6"],["Tinted lip balm","$8"]],total:"Full face under $60"},
+  {title:"The Quiet Powerhouse's Accessories",copy:"$0–$50. Accessories that elevate every outfit.",
+   items:[["Minimal watch — Amazon","$25"],["Classic sunglasses","$15"],["Leather belt","$18"],["Silk-feel scarf — Etsy","$14"],["Thin chain necklace","$10"],["Structured bag","$30"]],total:"All pieces under $50 each"},
+  {title:"Books Every Intelligent Professional Should Read",copy:"Style is thinking made visible. Read accordingly.",
+   items:[["\"Elegance\" — Kathleen Tessaro","Amazon"],["\"The Life-Changing Magic of Tidying Up\" — Marie Kondo","Amazon"],["\"Essential\" — The Minimalists","Amazon"],["Personal brand essentials","Amazon"]],total:"Foundation reading list"},
+  {title:"The Capsule Wardrobe by Budget Brand",copy:"Store-by-store breakdown: where quality hides at each price point.",
+   items:[["Target — basics that outperform $200 alternatives","Guide"],["Walmart — underrated quality pieces","Guide"],["H&M — career-building options","Guide"],["Uniqlo — cashmere-like knits, precise basics","Guide"],["Etsy — unique, timeless accessories","Guide"]],total:"The full store strategy"}
+];
+const LOOKS = [
+  {city:"The Milano Collection",badge:"RUNWAY • LIMITED",tag:"Italian precision. Sharp tailoring. Architectural elegance.",
+   colors:["#2d3748","#f5f0e6","#9bb3d4"],range:"$340–$890 (recreate for under $120)",
+   outfits:["Sharp blazer + flowing trousers + minimal jewelry","Monochrome power: charcoal everything","Cream + taupe + one statement piece"]},
+  {city:"The Paris Collection",badge:"EXCLUSIVE • CURATED",tag:"Effortless sophistication. Timeless codes. Parisian je ne sais quoi.",
+   colors:["#f5f0e6","#f0f4f8","#233044"],range:"$280–$750 (recreate for under $100)",
+   outfits:["Cream silk blend + neutral trousers + minimal shoes","The white shirt (worn 1000 ways)","Layered neutrals for effortless elegance"]},
+  {city:"The Seoul Collection",badge:"TRENDING • TECH",tag:"Forward innovation. Tech-meets-art. Contemporary boldness.",
+   colors:["#233044","#9bb3d4","#c5d4e8"],range:"$200–$650 (recreate for under $110)",
+   outfits:["Modern cut + pastel layers + bold shoes","Tech fabric + architectural shape","Unexpected pairing: navy + pastel blue + cream"]},
+  {city:"The Jaipur Collection",badge:"ARTISAN • HERITAGE",tag:"Heritage craft. Rich embellishment. Artisan soul.",
+   colors:["#7a3b46","#c9a86a","#e8e4dc"],range:"$320–$950 (recreate for under $130)",
+   outfits:["Embellished piece + minimal basics","Rich texture + refined accessories","Heritage meets contemporary"]}
+];
+const TESTIMONIALS = [
+  ["Finally, someone teaching elegance as strategy, not luxury. Not about trends, about principles.","James, 42, Finance Professional"],
+  ["I cut my morning routine from 30 minutes to 10. Same level of polish.","Michelle, 38, Tech Lead"],
+  ["Walmart pieces. Designer look. This actually works. No gatekeeping, just smart strategy.","Angela, 31, Creative Director"],
+  ["I'm teaching my daughter that elegance matters more than sexy. This system saved me.","Rebecca, 50, Executive Coach"],
+  ["Finally, a guide that treats me like a busy parent, not an aspiring model. Real, actionable.","Lisa, 44, Mom + Entrepreneur"],
+  ["The affordability is honest. The expertise is real. The results are immediate.","David, 55, CEO"],
+  ["Spent $1,200 on fashion coaching before. This $97 system is better and cheaper.","Sarah, 34, Attorney"],
+  ["My confidence completely shifted. Not because I'm thinner or richer. Because I'm intentional.","Marcus, 31, Creative"]
+];
+const FAQS = [
+  ["Do I really need expensive clothes to look elegant?","No. Quality matters more than price. This system teaches you how to choose $25 basics that outperform $200 alternatives. It's about fit, fabric, and intentional styling."],
+  ["How long does the system take daily?","10 minutes total. 1 minute selecting your outfit (you memorize 3 combinations). 3 minutes shower + skincare + sunscreen. 2 minutes minimal jewelry. 3 minutes hair, no styling. 1 minute exit. Elegant, not rushed."],
+  ["Can I combine archetypes?","Use the one closest to your professional environment. If you're transitioning careers, start with the new archetype. You can always adapt."],
+  ["What if I'm on a tight budget?","All recommendations are under $35 per piece. The entire 7-day quick start is $50 worth of basics. Elegance is not about spending money; it's about spending it intentionally."],
+  ["Will this work for my body type?","The system focuses on fit and proportion, not size. Every archetype includes guidance on silhouettes that balance and flatter. Elegance is about confidence and intention, which work on every body."],
+  ["How often do I need to refresh my wardrobe?","Quarterly seasonal refresh (add 2–3 pieces). Annual investment around $100. The foundation of 25–35 pieces lasts for years."],
+  ["Is this only for women?","No. The principles work for any gender. Elegance is intelligence made visible. That's universal."],
+  ["What if I want to stay trendy?","Trends fade. Elegance lasts. Invest your foundation in timeless pieces, then add trendier pieces seasonally. You'll look current without chasing."],
+  ["Can I return products?","Digital products are non-refundable (you get instant access). Membership can cancel anytime with no questions asked."],
+  ["How do I know if this is for me?","If you've ever felt overwhelmed by your closet, wished you could look expensive on a budget, or wanted your intelligence visible in how you dress — this system is for you. Take the free quiz."]
+];
+const CHAT_RESPONSES = [
+  [["difference","archetype"],"Each archetype reflects a different professional energy. Modern Professional = clean lines, strategic color. Quiet Authority = executive presence, timeless. Creative Sophisticate = artistic flair, texture. Refined Minimalist = restraint, monochrome. Take the quiz to find yours."],
+  [["between","which","choose"],"Choose based on your primary professional environment. Modern Professional for corporate/tech. Quiet Authority for executive roles. Creative Sophisticate for creative fields. Refined Minimalist if simplicity is your value. You can always adjust after trying."],
+  [["cost","price","much"],"Free quiz. Free archetype guide (email signup). Paid products range from $17–$97 one-time, or $27/month membership. Most people start with the free guide and upgrade when ready."],
+  [["trend","timeless"],"Timeless. We teach fashion principles — fit, proportion, color theory, fabric quality — not trends. You'll look elegant in 2026 and 2036. Trends are seasonal add-ons, not the foundation."],
+  [["men","man","gender"],"Absolutely. Elegance is universal. The archetypes apply to any gender. Principles are about intention, not appearance codes."],
+  [["parent","busy","time","kids"],"Yes. The 10-minute morning routine was designed for busy professionals and parents. The system saves time while increasing polish. That's the whole point."],
+  [["brand","store","walmart","target","budget"],"Walmart, Target, H&M, Uniqlo, Amazon, Etsy. All tested for quality, fit, and price. The Capsule Blueprint includes specific stores for each archetype."],
+  [["example","see","before buy","sample"],"Take the free quiz first. You'll get your archetype description + 7 essential pieces + where to buy them. Then explore the shop to see what else is available."]
+];
+
+/* ============ STATE ============ */
+let cart = JSON.parse(localStorage.getItem("ee_cart")||"[]");
+let coupon = localStorage.getItem("ee_coupon")||"";
+let quizIdx = 0, quizAnswers = [], currentArch = null, societyAnnual = false;
+
+/* ============ HELPERS ============ */
+const $ = id => document.getElementById(id);
+const money = n => n===0?"FREE":"$"+n.toFixed(2).replace(/\.00$/,"");
+function toast(msg){const t=$("toast");t.textContent=msg;t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("show"),2800)}
+function saveCart(){localStorage.setItem("ee_cart",JSON.stringify(cart));localStorage.setItem("ee_coupon",coupon)}
+function validEmail(e){return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)}
+function captureEmail(inputId,confirmId){
+  const v=$(inputId).value.trim();
+  if(!validEmail(v)){toast("Enter a valid email address.");return}
+  $(confirmId).style.display="block";$(inputId).value="";
+  localStorage.setItem("ee_email",v);
+  toast("Guide sent. Check your inbox in 30 seconds.");
+}
+function closeOverlay(id){$(id).classList.remove("open")}
+
+/* ============ QUIZ ============ */
+function renderQuestion(){
+  const q=QUESTIONS[quizIdx];
+  $("quizCount").textContent="QUESTION "+(quizIdx+1)+" OF 8";
+  $("progressFill").style.width=((quizIdx)/8*100)+"%";
+  $("quizQ").textContent=q.q;
+  $("quizOpts").innerHTML=q.opts.map((o,i)=>`<button class="quiz-opt" onclick="selectOpt(${i},this)">${o}</button>`).join("");
+  $("quizNext").style.display="none";
+  $("quizNext").textContent = quizIdx===7?"See My Archetype":"Next";
+}
+function selectOpt(i,btn){
+  quizAnswers[quizIdx]=i;
+  document.querySelectorAll(".quiz-opt").forEach(b=>b.classList.remove("selected"));
+  btn.classList.add("selected");
+  $("quizNext").style.display="inline-block";
+}
+function nextQuestion(){
+  if(quizIdx<7){quizIdx++;renderQuestion()}
+  else showResult();
+}
+function showResult(){
+  const scores={MP:0,QA:0,CS:0,RM:0};
+  quizAnswers.forEach((a,i)=>scores[QUESTIONS[i].map[a]]++);
+  currentArch=Object.keys(scores).sort((a,b)=>scores[b]-scores[a])[0];
+  const A=ARCHETYPES[currentArch];
+  $("progressFill").style.width="100%";
+  $("quizFlow").style.display="none";
+  $("quizResult").style.display="block";
+  $("archName").textContent=A.name;
+  $("archTag").textContent=A.tag;
+  $("archDesc").textContent=A.desc;
+  $("archRef").textContent=A.ref;
+  $("archPalette").innerHTML=A.palette.map(([hex,label])=>`<div class="swatch"><i style="background:${hex}"></i><span>${label}<br>${hex}</span></div>`).join("");
+  $("archUniform").innerHTML=A.uniform.map(([item,price])=>`<li>${item}<b>${price}</b></li>`).join("");
+  localStorage.setItem("ee_archetype",currentArch);
+}
+function restartQuiz(){quizIdx=0;quizAnswers=[];$("quizResult").style.display="none";$("quizFlow").style.display="block";renderQuestion()}
+function shareArchetype(){
+  const A=ARCHETYPES[currentArch||"MP"];
+  const text=`I'm a ${A.name} according to Effortless Elegance. Dress your intelligence.`;
+  if(navigator.share){navigator.share({text}).catch(()=>{})}
+  else if(navigator.clipboard){navigator.clipboard.writeText(text);toast("Copied to clipboard — paste anywhere.")}
+}
+
+/* ============ SHOP ============ */
+function renderProducts(){
+  const videoIds={workbook:["video-fit-assessment.png","video-fabric-quality.png","video-color-matching.png","video-accessories.png","video-styling-tricks.png","video-grooming.png"]};
+  $("productGrid").innerHTML=PRODUCTS.map(p=>{
+    const priceLabel=p.membership?(societyAnnual?"$247/year":"$27/month"):money(p.price);
+    const toggle=p.membership?`<div class="billing-toggle"><button class="${societyAnnual?"":"active"}" onclick="setBilling(false)">Billed monthly</button><button class="${societyAnnual?"active":""}" onclick="setBilling(true)">Billed annually</button></div>`:"";
+    const btn=p.free
+      ?`<a href="#quiz" class="btn" style="text-align:center">Take the Free Quiz</a>`
+      :`<button class="btn" onclick="addToCart('${p.id}')">Add to Cart</button>`;
+    const videoThumb=p.id==="workbook"?`<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0;font-size:10px"><img src="video-fit-assessment.png" style="width:100%;border-radius:2px;opacity:.8" alt="Video 1"><img src="video-fabric-quality.png" style="width:100%;border-radius:2px;opacity:.8" alt="Video 2"><img src="video-color-matching.png" style="width:100%;border-radius:2px;opacity:.8" alt="Video 3"><img src="video-accessories.png" style="width:100%;border-radius:2px;opacity:.8" alt="Video 4"><img src="video-styling-tricks.png" style="width:100%;border-radius:2px;opacity:.8" alt="Video 5"><img src="video-grooming.png" style="width:100%;border-radius:2px;opacity:.8" alt="Video 6"></div>`:"";
+    return `<div class="card product fade-in">
+      <div class="badge">${p.format}</div>
+      <h3>${p.name}</h3>
+      <p class="price">${priceLabel}</p>
+      <p class="benefit">${p.benefit}</p>
+      <div class="stars">★★★★★ 4.9</div>
+      <ul>${p.bullets.map(b=>`<li>${b}</li>`).join("")}</ul>
+      ${videoThumb}
+      ${toggle}
+      <p class="quote">${p.quote}</p>
+      ${btn}
+    </div>`;
+  }).join("");
+  observeFades();
+}
+function setBilling(annual){societyAnnual=annual;renderProducts()}
+function addToCart(id){
+  const p=PRODUCTS.find(x=>x.id===id);
+  let name=p.name,price=p.price;
+  if(p.membership&&societyAnnual){name+=" (Annual)";price=p.priceAnnual}
+  else if(p.membership){name+=" (Monthly)"}
+  addItem(id+(p.membership&&societyAnnual?"_a":""),name,price);
+}
+function addBundle(key){const b=BUNDLES[key];addItem("bundle_"+key,b.name,b.price)}
+function addItem(id,name,price){
+  const found=cart.find(i=>i.id===id);
+  if(found)found.qty++;else cart.push({id,name,price,qty:1});
+  saveCart();renderCart();toggleCart(true);
+  toast(name+" added to cart.");
+}
+function removeItem(id){cart=cart.filter(i=>i.id!==id);saveCart();renderCart()}
+function changeQty(id,d){
+  const it=cart.find(i=>i.id===id);if(!it)return;
+  it.qty+=d;if(it.qty<1)cart=cart.filter(i=>i.id!==id);
+  saveCart();renderCart();
+}
+function cartCalc(){
+  const sub=cart.reduce((s,i)=>s+i.price*i.qty,0);
+  const disc=coupon==="QUIZ10"?sub*0.10:0;
+  const tax=(sub-disc)*0.07;
+  return {sub,disc,tax,total:sub-disc+tax};
+}
+function renderCart(){
+  $("cartCount").textContent=cart.reduce((s,i)=>s+i.qty,0);
+  $("cartItems").innerHTML=cart.length?cart.map(i=>`
+    <div class="cart-item">
+      <div style="flex:1">${i.name}<br><span style="color:var(--text-muted);font-size:12px">${money(i.price)}</span></div>
+      <div class="qty"><button onclick="changeQty('${i.id}',-1)" aria-label="Decrease">−</button>${i.qty}<button onclick="changeQty('${i.id}',1)" aria-label="Increase">+</button></div>
+      <button class="rm" onclick="removeItem('${i.id}')" aria-label="Remove">×</button>
+    </div>`).join("")
+    :`<p style="font-size:14px;color:var(--text-muted);text-align:center;padding:30px 0">Your cart is empty. Start with the free quiz.</p>`;
+  const c=cartCalc();
+  const totalsHtml=`
+    <div><span>Subtotal</span><span>${money(c.sub)}</span></div>
+    ${c.disc?`<div style="color:var(--sage)"><span>Coupon QUIZ10 (−10%)</span><span>−${money(c.disc)}</span></div>`:""}
+    <div><span>Estimated tax</span><span>${money(c.tax)}</span></div>
+    <div class="grand"><span>Total</span><span>${money(c.total)}</span></div>`;
+  $("cartTotals").innerHTML=totalsHtml;
+  const hasMembership=cart.some(i=>i.id.startsWith("society"));
+  const hasBlueprint=cart.some(i=>i.id==="blueprint");
+  $("cartUpsell").innerHTML=hasMembership&&!hasBlueprint
+    ?`Members save: add <b>The Blueprint of Elegance</b> at 20% off — <a href="javascript:addItem('blueprint_disc','Blueprint of Elegance (Member 20% off)',77.60)">add for $77.60</a>`
+    :!hasMembership&&cart.length
+    ?`Add <b>The Society Membership</b> and save 15% on this order's strategy — <a href="javascript:addToCart('society')">add membership</a>`
+    :`Tip: use coupon <b>QUIZ10</b> after taking the quiz.`;
+}
+function applyCoupon(){
+  const v=$("couponInput").value.trim().toUpperCase();
+  if(v==="QUIZ10"){coupon=v;saveCart();renderCart();toast("Coupon applied: 10% off.")}
+  else{toast("Coupon not recognized.")}
+}
+function toggleCart(open){$("cartDrawer").classList.toggle("open",open)}
+
+/* ============ CHECKOUT ============ */
+function openCheckout(){
+  if(!cart.length){toast("Your cart is empty.");return}
+  toggleCart(false);
+  $("checkoutFormWrap").style.display="block";
+  $("orderConfirm").style.display="none";
+  const saved=localStorage.getItem("ee_email");if(saved)$("coEmail").value=saved;
+  $("checkoutTotals").innerHTML=$("cartTotals").innerHTML;
+  $("checkoutOverlay").classList.add("open");
+}
+function placeOrder(e){
+  e.preventDefault();
+  const email=$("coEmail").value.trim();
+  if(!validEmail(email)){toast("Enter a valid email.");return}
+  localStorage.setItem("ee_email",email);
+  const num="EE-"+Date.now().toString().slice(-8);
+  $("orderNumber").textContent="Order "+num+" — Confirmed "+new Date().toLocaleTimeString();
+  $("orderDownloads").innerHTML=cart.map(i=>{
+    const dlLink=`javascript:downloadProduct('${i.name.replace(/'/g,"\\'")}')`
+    return`<li>${i.name}<b><a href="${dlLink}">Download Now</a></b></li>`
+  }).join("");
+  cart=[];coupon="";saveCart();renderCart();
+  $("checkoutFormWrap").style.display="none";
+  $("orderConfirm").style.display="block";
+}
+function downloadProduct(name){
+  const pdfMap={
+    "Archetype Guide":"Archetype-Guide-Free.pdf",
+    "7-Day Quick Start":"7-Day-Quick-Start.pdf",
+    "90-Day Elegance Tracker":"90-Day-Elegance-Tracker.pdf",
+    "Capsule Blueprint":"Capsule-Blueprint.pdf",
+    "Archetype Workbook":"Archetype-Workbook.pdf",
+    "Blueprint of Elegance":"Blueprint-of-Elegance.pdf"
+  };
+  const fileName=pdfMap[name]||name.replace(/\s+/g,"-")+".pdf";
+  const link=document.createElement("a");
+  link.href=fileName;link.download=fileName;link.click();
+  toast("Downloaded: "+name);
+}
+
+/* ============ COLLECTIONS / LOOKBOOK / FAQ / TESTIMONIALS ============ */
+function renderCollections(){
+  $("collectionGrid").innerHTML=COLLECTIONS.map(c=>`
+    <div class="card collection fade-in">
+      <h3>${c.title}</h3>
+      <p style="font-size:13px;margin:8px 0">${c.copy}</p>
+      <ul class="items">${c.items.map(([n,p])=>{
+        const safe=n.replace(/'/g,"\\'").replace(/"/g,'&quot;');
+        const link=c.affiliateLink||`javascript:addAffiliateItem('${safe}',parseFloat('${p.replace(/[^0-9.]/g,'')}')||0)`;
+        return`<li><span>${n}</span><a href="${link}">${p} →</a></li>`
+      }).join("")}</ul>
+      <p class="total">${c.total}</p>
+    </div>`).join("");
+}
+function addAffiliateItem(name,price){
+  addItem("aff_"+Date.now(),name,price||0);
+  toast(name+" added to cart.");
+}
+function renderLooks(){
+  const lookbookFiles={
+    "The Milano Collection":"lookbook-milano.png",
+    "The Paris Collection":"lookbook-paris.png",
+    "The Seoul Collection":"lookbook-seoul.png",
+    "The Jaipur Collection":"lookbook-jaipur.png"
+  };
+  $("lookGrid").innerHTML=LOOKS.map(l=>`
+    <div class="card look fade-in">
+      <img src="${lookbookFiles[l.city]||'lookbook-placeholder.png'}" style="width:100%;height:auto;border-radius:4px;margin-bottom:12px;border:1px solid var(--border-color)" alt="${l.city} preview">
+      <div class="badge">${l.badge}</div>
+      <div class="city">${l.city}</div>
+      <div class="tagline">${l.tag}</div>
+      <div class="look-palette">${l.colors.map(c=>`<i style="background:${c}"></i>`).join("")}</div>
+      <ul class="outfits">${l.outfits.map(o=>`<li>${o}</li>`).join("")}</ul>
+      <p class="range">Runway range: ${l.range}</p>
+    </div>`).join("");
+}
+function renderFaq(){
+  $("faqList").innerHTML=FAQS.map(([q,a],i)=>`
+    <div class="faq-item" id="faq${i}">
+      <button class="faq-q" onclick="document.getElementById('faq${i}').classList.toggle('open')" aria-expanded="false">${q}</button>
+      <div class="faq-a"><p>${a}</p></div>
+    </div>`).join("");
+}
+let testiIdx=0,testiTimer;
+function showTesti(i){
+  testiIdx=i;
+  const [q,c]=TESTIMONIALS[i];
+  $("testiQuote").textContent="“"+q+"”";
+  $("testiCite").textContent="— "+c;
+  document.querySelectorAll("#testiDots button").forEach((b,j)=>b.classList.toggle("active",j===i));
+}
+function startTesti(){
+  $("testiDots").innerHTML=TESTIMONIALS.map((_,i)=>`<button onclick="showTesti(${i})" aria-label="Testimonial ${i+1}"></button>`).join("");
+  showTesti(0);
+  testiTimer=setInterval(()=>showTesti((testiIdx+1)%TESTIMONIALS.length),5000);
+}
+
+/* ============ CHATBOT ============ */
+const QUICK=["What's an archetype?","How much does this cost?","Can men use this?","What budget brands?"];
+function toggleChat(){
+  const p=$("chatPanel");p.classList.toggle("open");
+  if(p.classList.contains("open")&&!$("chatMsgs").children.length){
+    botSay("Welcome. I'm your AI stylist — direct answers, no hype. Ask about archetypes, pricing, brands, or where to start.");
+    $("chatQuick").innerHTML=QUICK.map(q=>`<button onclick="quickChat('${q.replace(/'/g,"\\'")}')">${q}</button>`).join("");
+  }
+}
+function quickChat(q){$("chatInput").value=q;sendChat()}
+function botSay(text){
+  const d=document.createElement("div");d.className="msg bot";d.textContent=text;
+  $("chatMsgs").appendChild(d);$("chatMsgs").scrollTop=1e6;
+}
+function sendChat(){
+  const inp=$("chatInput"),v=inp.value.trim();if(!v)return;
+  const u=document.createElement("div");u.className="msg user";u.textContent=v;
+  $("chatMsgs").appendChild(u);inp.value="";
+  const low=v.toLowerCase();
+  let reply=null;
+  for(const [keys,resp] of CHAT_RESPONSES){
+    if(keys.some(k=>low.includes(k))){reply=resp;break}
+  }
+  if(!reply)reply="Good question. Start with the free quiz — it clarifies your archetype, palette, and 7 essential pieces. Everything else builds from there. Ready to discover your archetype? Take the quiz.";
+  setTimeout(()=>botSay(reply),400);
+}
+
+/* ============ SOCIAL PROOF TOASTS ============ */
+const PURCHASES=["Michelle just purchased The Blueprint","Angela purchased the 7-Day Quick Start","David joined The Society","Sarah downloaded the free Archetype Guide","Marcus purchased the Capsule Blueprint"];
+let purchaseIdx=0;
+setInterval(()=>{toast(PURCHASES[purchaseIdx%PURCHASES.length]);purchaseIdx++},22000);
+
+/* ============ EXIT INTENT ============ */
+let exitShown=sessionStorage.getItem("ee_exit")==="1";
+document.addEventListener("mouseout",e=>{
+  if(!exitShown&&e.clientY<8&&!e.relatedTarget){
+    exitShown=true;sessionStorage.setItem("ee_exit","1");
+    $("exitOverlay").classList.add("open");
+  }
+});
+
+/* ============ FADE-IN OBSERVER ============ */
+function observeFades(){
+  const io=new IntersectionObserver(entries=>{
+    entries.forEach((en,i)=>{if(en.isIntersecting){setTimeout(()=>en.target.classList.add("visible"),i*100);io.unobserve(en.target)}});
+  },{threshold:.1});
+  document.querySelectorAll(".fade-in:not(.visible)").forEach(el=>io.observe(el));
+}
+
+/* ============ INIT ============ */
+renderQuestion();
+renderProducts();
+renderCollections();
+renderLooks();
+renderFaq();
+startTesti();
+renderCart();
+observeFades();
+document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',()=>$('navLinks').classList.remove('open')));
+</script>
+</body>
+</html>
